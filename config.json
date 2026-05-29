@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "searchcrocess",
+        "uuid": 549287,
+        "checksum": "7g3qen"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
